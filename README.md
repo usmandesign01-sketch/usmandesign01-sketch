@@ -1,8 +1,12 @@
 <div align="center">
 
-# Hi, I'm Usman Khan 👋
+# Usman Khan 🐍
 
-### Python Learner · Cloud & DevOps Enthusiast
+### Python by passion · Inspired by [Guido van Rossum](https://gvanrossum.github.io/)
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" width="120" alt="Python logo">
+
+</div>
 
 **Coding with Python**
 
