@@ -2,9 +2,9 @@
 
 # Hi, I'm Usman Khan 👋
 
-### Python Learner · Exploring Cloud & DevOps
+### Python Learner · Cloud & DevOps Enthusiast
 
-**Build · Break · Fix · Learn · Repeat**
+**Coding with Python**
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/usmandesign01-sketch)
@@ -15,15 +15,14 @@
 
 ## 👨‍💻 About Me
 
-- 🐍 Practicing Python and building my programming foundations
-- ☁️ Exploring cloud computing and DevOps
-- 🧪 Learning through hands-on projects and regular practice
-- 🚀 Sharing my learning journey publicly
+- 🐍 Learning Python through hands-on practice
+- 🧪 Improving through projects and experimentation
+- 🚀 Building consistently and learning continuously
 
 ## 🚀 Featured Projects
 
-- [Python Practice](https://github.com/usmandesign01-sketch/python_practice) — chapter-wise Python practice
-- [Revision](https://github.com/usmandesign01-sketch/revision) — notes and practice exercises
+- [Python Practice](https://github.com/usmandesign01-sketch/python_practice) — chapter-wise Python exercises
+- [Revision](https://github.com/usmandesign01-sketch/revision) — notes and programming practice
 
 ## 🛠️ Skills I'm Building
 
@@ -33,7 +32,7 @@
 ![Cloud Computing](https://img.shields.io/badge/Cloud-Exploring-2496ED?style=flat-square&logo=icloud&logoColor=white)
 ![DevOps](https://img.shields.io/badge/DevOps-Learning-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 
-## 📊 GitHub at a Glance
+## 📊 GitHub Activity
 
 <div align="center">
 
@@ -47,6 +46,6 @@
 
 <div align="center">
 
-*Building consistently, learning continuously.*
+*Inspired by the Python community — building one step at a time.*
 
 </div>
